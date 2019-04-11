@@ -31,3 +31,13 @@ I slutet fick jag ett problem med att länka ihop id från en användare med id 
 
 ### Vad ska jag göra nästa gång?
 Försöka åtgärda det problem jag hade idag och sedan förmodligen lägga till kommentarer och sedan mer avancerad funktionalitet som "uppvote" av inlägg. Ska även göra sekvensdiagram. 
+
+## Inlägg 4 (2019-04-11)
+### Vad har jag gjort?
+Jag har åtgärdat felet med loginsytemet (Jämförde username till id på ett ställe), gjorde så att inläggen syns på startsidan + man ser vem som har skrivit dem. La även till en logga ut knapp.
+
+### Vad har jag haft för problem?
+Tog rätt mycket felsökande för att hitta login felet, hur man gjorde så att inläggen som låg på databasen skrevs ut till slim hade jag en del problem med. 
+
+### Vad ska jag göra nästa gång?
+Möjligtvis lägga till en kommentars funktion för inläggen eller göra så att man kan lägga in bilder i sina inlägg. 
