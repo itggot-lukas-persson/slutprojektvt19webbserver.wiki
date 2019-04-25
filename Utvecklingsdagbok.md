@@ -41,3 +41,11 @@ Tog rätt mycket felsökande för att hitta login felet, hur man gjorde så att 
 
 ### Vad ska jag göra nästa gång?
 Möjligtvis lägga till en kommentars funktion för inläggen eller göra så att man kan lägga in bilder i sina inlägg. 
+
+## Inlägg 5 (2019-04-25)
+### Vad har jag gjort?
+Uppdaterade min produktbeskrivning och började att lägga till så att man kan kommentera på inlägg.
+### Vad har jag haft för problem?
+Fattade inte hur jag skulle länka kommentaren till både en visst inlägg och en användare. Hur tabellen i databasen skulle se hade jag också svårigheter med men jag tror att jag löste det, (text, user_id, comment_id).
+### Vad ska jag göra nästa gång?
+Fortsätta med att implementera kommentarer. 
