@@ -6,11 +6,13 @@
 Ett forum likt Reddit/Flashback med användar skapta inlägg som folk sedan kan kommentera på.
 
 ## 2. Vyer (sidor)
-- Homepage, startsidan dit man kommer när man surfar in på sidan. Här kan man se alla inlägg och även knappar för att
+- index: startsidan dit man kommer när man surfar in på sidan. Här kan man se alla inlägg och även knappar för att
 logga in och registrera ett nytt konto.
-- Registrerings delsida, sidan dit man kommer om man klickar på "register" knappen på Homepage. Här skapar man ett 
+- register: sidan dit man kommer om man klickar på "register" knappen på startsidan. Här skapar man ett 
 konto genom att skriva in ett användarnamn, lösenord och email-adress.
-- Login delsida, sidan dit man kommer om man klickar på "login" knappen på Homepage. Här skriver man in sitt användarnamn och lösenord och klickar sedan på login för att då bli redirectad till Homepage igen.  
+- login: Sidan dit man kommer om man klickar på "login" knappen på startsidan. Här skriver man in sitt användarnamn och lösenord och klickar sedan på login för att då bli redirectad till startsidan igen ifall man använt rätt användaruppgifter, annars hamnar man på en error sida där man kan sedan gå tillbaks till login sidan för att försöka igen.
+- error: Error sidan som kommer upp om man skriver in fel användaruppgifter.
+- newpost: För att komma in på denna delsida på måste man först ha loggat in, sedan kommer man kunna klicka på en knapp på startsidan. Inne i newpost så kan man skapa ett nytt eget inlägg (endast text för tillfället) som sedan läggs upp på startsidan. 
 
 ## 3. Funktionalitet (med sekvensdiagram)
 Basic funktionalitet:
