@@ -49,3 +49,11 @@ Uppdaterade min produktbeskrivning och började att lägga till så att man kan 
 Fattade inte hur jag skulle länka kommentaren till både en visst inlägg och en användare. Hur tabellen i databasen skulle se hade jag också svårigheter med men jag tror att jag löste det, (text, user_id, comment_id).
 ### Vad ska jag göra nästa gång?
 Fortsätta med att implementera kommentarer. 
+
+## Inlägg 6 (2019-05-02)
+### Vad har jag gjort?
+Försökt få kommentarer att fungera, också skrivit mer på dokumentationen.
+### Vad har jag haft för problem?
+Inte fått kommentarer att fungera, något med databasen som inte funkar.
+### Vad ska jag göra nästa gång?
+Lämna in
