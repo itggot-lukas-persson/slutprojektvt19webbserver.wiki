@@ -56,4 +56,20 @@ Försökt få kommentarer att fungera, också skrivit mer på dokumentationen.
 ### Vad har jag haft för problem?
 Inte fått kommentarer att fungera, något med databasen som inte funkar.
 ### Vad ska jag göra nästa gång?
-Lämna in
+Finslipa och lämna in
+
+## Inlägg 7 (2019-05-09)
+### Vad har jag gjort?
+Började dela upp min kod mellan sql kod och ruby. 
+### Vad har jag haft för problem?
+Hur man fick data som används i båda filerna att föras över på ett korrekt sätt. Fixade det genom att returnera den data som krävs i module.rb och sedan anropa funktionen i app.rb. 
+### Vad ska jag göra nästa gång?
+Komplimentera mitt projekt utefter bedömningen av läraren.
+
+## Inlägg 8 (2019-05-16)
+### Vad har jag gjort?
+Fixade ett problem med inloggningssystemet som gjorde så att lösenordet inte spelade roll om det var rätt eller inte, det enda som krävdes var att användarnamnet fanns i databasen. Slutförde även uppdelningen av kod.
+### Vad har jag haft för problem?
+Blev ett error när både lösenord och användarnamn var fel, den kunde inte hantera när funktionen returnerade nil. Fixade detta genom att lägga till ett if statement som gjorde att man redirectades direkt till error sidan om funktionen returnerade nil. 
+### Vad ska jag göra nästa gång? 
+Ska jag se om jag måste komplettera något mer.  
