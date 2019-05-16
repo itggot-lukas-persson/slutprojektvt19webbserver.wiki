@@ -72,4 +72,4 @@ Fixade ett problem med inloggningssystemet som gjorde så att lösenordet inte s
 ### Vad har jag haft för problem?
 Blev ett error när både lösenord och användarnamn var fel, den kunde inte hantera när funktionen returnerade nil. Fixade detta genom att lägga till ett if statement som gjorde att man redirectades direkt till error sidan om funktionen returnerade nil. 
 ### Vad ska jag göra nästa gång? 
-Ska jag se om jag måste komplettera något mer.  
+Ska se om jag måste komplettera något mer.  
