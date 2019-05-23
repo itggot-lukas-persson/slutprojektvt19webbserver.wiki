@@ -73,3 +73,11 @@ Fixade ett problem med inloggningssystemet som gjorde så att lösenordet inte s
 Blev ett error när både lösenord och användarnamn var fel, den kunde inte hantera när funktionen returnerade nil. Fixade detta genom att lägga till ett if statement som gjorde att man redirectades direkt till error sidan om funktionen returnerade nil. 
 ### Vad ska jag göra nästa gång? 
 Ska se om jag måste komplettera något mer.  
+
+## Inlägg 9 (2019-05-23)
+### Vad har jag gjort?
+Har lagt till before filter som kollar att man är inloggad innan man får komma in på vissa routes. 
+### Vad har jag haft för problem?
+Syntaxen till configure var oklar men löstes med hjälp av lärare.
+### Vad ska jag göra nästa gång?
+Ska fixa så att man använder configure istället för en global variabel när man validerar. 
